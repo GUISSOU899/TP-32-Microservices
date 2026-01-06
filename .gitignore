@@ -1,0 +1,17 @@
+﻿target/
+build/
+.gradle/
+out/
+
+.idea/
+.vscode/
+*.iml
+
+*.log
+.env
+.DS_Store
+Thumbs.db
+
+node_modules/
+dist/
+coverage/
